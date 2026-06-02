@@ -1,0 +1,1 @@
+# pixelsage-static
